@@ -29,6 +29,17 @@ anchor images** of the subject (from arbitrary viewpoints), WorldCast
 generates a video that follows the target camera motion while preserving the
 subject's identity across viewpoints.
 
+## Method Overview
+
+<img src="./assets/method/overview.jpg" width="100%"/>
+
+WorldCast couples **scale-aligned geometric guidance** (the initial view is
+lifted to a 3D point cloud, scale-aligned to the target trajectory, and
+splat-rendered along the path for RGB guidance + coverage masks) with
+**Geometry-Aligned Memory Attention (GAMA)**, which retrieves and injects
+view-relevant character features from multi-view anchors in a shared
+coordinate frame — built on the Wan2.1-I2V-14B flow-matching backbone.
+
 ## News
 
 - **[2026.10.23]** Initial release: inference code, bundled demo case, and project page.
