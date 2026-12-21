@@ -6,6 +6,8 @@
 
 <a href="https://arxiv.org/abs/2610.33135"><img src="https://img.shields.io/static/v1?label=Paper&message=arXiv%20%C2%B7%202610.33135&color=red"></a>
 &ensp;
+<a href="#"><img src="https://img.shields.io/static/v1?label=Venue&message=ICLR%202027&color=purple"></a>
+&ensp;
 <a href="https://pixctrol.github.io/WorldCast/"><img src="https://img.shields.io/static/v1?label=Project%20Page&message=Page&color=green"></a>
 &ensp;
 <a href="https://github.com/PixCtrol/WorldCast"><img src="https://img.shields.io/static/v1?label=Code&message=Github&color=blue"></a>
@@ -31,6 +33,7 @@ subject's identity across viewpoints.
 
 - **[2026.10.23]** Initial release: inference code, bundled demo case, and project page.
 - **[2026.10.28]** Model checkpoints released on [HuggingFace](https://huggingface.co/ly56/worldcast/).
+- **[2026.12.17]** 🎉 WorldCast is accepted to **ICLR 2027**!
 
 ## TODO
 
@@ -129,14 +132,11 @@ shown in `examples/anchor_case_manifest.example.json`, and the bundled
 If WorldCast is useful for your research, please cite our paper:
 
 ```bibtex
-@misc{worldcast,
-  title         = {WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control},
-  author        = {Cao, Lei and Liu, Yu and Liao, Wenhua and Zhang, Peng and Wang, Fei and Zhang, Hao and Le, Jiajun and Zhou, Daiguo and Luan, Jian and Ma, Jiayi},
-  year          = {2026},
-  eprint        = {2610.33135},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2610.33135}
+@inproceedings{worldcast,
+  title     = {WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control},
+  author    = {Cao, Lei and Liu, Yu and Liao, Wenhua and Zhang, Peng and Wang, Fei and Zhang, Hao and Le, Jiajun and Zhou, Daiguo and Luan, Jian and Ma, Jiayi},
+  booktitle = {The International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
